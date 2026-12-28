@@ -3,11 +3,11 @@ export type Language = 'pt' | 'en';
 export const content = {
   pt: {
     hero: {
-      role: "Engenheiro de Software & Desenvolvedor Backend",
-      headline: "Desenvolvimento de aplicações web escaláveis e automação de processos.",
-      subtext: "Mais de 7 anos projetando sistemas, APIs e integrações em nuvem com foco em estabilidade, manutenção limpa e eficiência operacional.",
-      ctaProjects: "Ver Projetos",
-      ctaContact: "Entrar em Contato",
+      role: "Engenheiro de Software | Desenvolvedor Backend",
+      headline: "Desenvolvimento software confiável para resolver problemas reais.",
+      subtext: "Engenheiro de software com mais de 7 anos de experiência no desenvolvimento de aplicações web, APIs REST e soluções em nuvem. Experiência com PHP/Laravel e equipes internacionais, com atuação crescente em automação com Python e inteligência artificial aplicada.",
+      ctaProjects: "Explorar Projetos",
+      ctaContact: "Entre em Contato",
     },
     skills: {
       title: "Tecnologias & Ferramentas",
@@ -74,20 +74,35 @@ export const content = {
       title: "Projetos em Destaque",
       items: [
         {
+          title: "Teresina Daily Pulse",
+          category: "Engenharia de IA / Automação",
+          description: "Pipeline automatizado que transforma notícias locais em episódios diários de podcast, utilizando embeddings para deduplicação semântica, LLMs com validação de saídas estruturadas, síntese de voz e publicação via RSS.",
+          tech: [
+            "Python",
+            "FastAPI",
+            "LLMs",
+            "Embeddings",
+            "Pydantic",
+            "GitHub Actions"
+          ],
+          linkLive: "https://open.spotify.com/show/504MGJgBqPR2B2kNo1V8MG",
+          linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse"
+        },
+        {
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
-          description: "Pipeline automatizado e serverless para coleta concorrente, filtragem e entrega em tempo real de notícias no Telegram, utilizando Goroutines, Turso (libSQL) e GitHub Actions.",
+          description: "Serviço automatizado de agregação de notícias que realiza coleta concorrente em múltiplas fontes, utiliza persistência em nuvem para evitar notificações duplicadas e distribui atualizações via Telegram.",
           tech: ["Go (Golang)", "Turso (libSQL)", "GitHub Actions", "Telegram API"],
           linkLive: "https://t.me/vascaonews",
           linkGithub: "https://github.com/eliasmaia/vasco-news-engine"
         },
         {
-          title: "Clínica Vida & Saúde",
-          category: "Web / Landing Page",
-          description: "Landing page médica de alta performance com design responsivo, suporte a Open Graph, SEO avançado e nota 100 no Google Lighthouse.",
-          tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Vercel"],
-          linkLive: "https://clinicavidaesaude.vercel.app",
-          linkGithub: "https://github.com/eliasmaia/landing-page-clinica"
+          title: "Go Shortener",
+          category: "Backend / Go",
+          description: "Encurtador de URLs de alta performance e baixa latência desenvolvido em Go para gerenciamento eficiente de links.",
+          tech: ["Go (Golang)", "REST API", "Backend"],
+          linkLive: null,
+          linkGithub: "https://github.com/eliasmaia/goshortener"
         },
         {
           title: "Movies Wrapped",
@@ -98,17 +113,17 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/movies_wrapped"
         },
         {
-          title: "Go Shortener",
-          category: "Backend / Go",
-          description: "Encurtador de URLs de alta performance e baixa latência desenvolvido em Go para gerenciamento eficiente de links.",
-          tech: ["Go (Golang)", "REST API", "Backend"],
-          linkLive: null,
-          linkGithub: "https://github.com/eliasmaia/goshortener"
+          title: "Clínica Vida & Saúde",
+          category: "Web / Landing Page",
+          description: "Landing page médica de alta performance com design responsivo, suporte a Open Graph, SEO avançado e nota 100 no Google Lighthouse.",
+          tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Vercel"],
+          linkLive: "https://clinicavidaesaude.vercel.app",
+          linkGithub: "https://github.com/eliasmaia/landing-page-clinica"
         }
       ]
     },
     footer: {
-      rights: "Elias Maia. Todos os direitos reservados.",
+      rights: "Elias Moraes. Todos os direitos reservados.",
       contactText: "Quer desenvolver um projeto ou discutir uma oportunidade?",
       email: "eeliasmaia@gmail.com",
       linkedin: "https://www.linkedin.com/in/elias-de-moraes-neto/",
@@ -117,10 +132,10 @@ export const content = {
   },
   en: {
     hero: {
-      role: "Senior Software Engineer & Backend Developer",
-      headline: "Building scalable web applications and automated backend systems.",
-      subtext: "7+ years designing software architecture, APIs, and cloud integrations focused on reliability, clean code, and operational efficiency.",
-      ctaProjects: "View Projects",
+      role: "Software Engineer | Backend Developer",
+      headline: "Building reliable software that solves real problems.",
+      subtext: "Software engineer with 7+ years of experience building web applications, REST APIs, and cloud-based solutions. Experienced in PHP/Laravel and international teams, with a growing focus on Python automation and applied AI.",
+      ctaProjects: "Explore Projects",
       ctaContact: "Get in Touch",
     },
     skills: {
@@ -188,20 +203,35 @@ export const content = {
       title: "Featured Projects",
       items: [
         {
+          title: "Teresina Daily Pulse",
+          category: "AI Engineering / Automation",
+          description: "An automated news-to-podcast pipeline that uses vector embeddings for semantic deduplication, LLMs with structured output validation, text-to-speech, and scheduled publication through RSS.",
+          tech: [
+            "Python",
+            "FastAPI",
+            "LLMs",
+            "Embeddings",
+            "Pydantic",
+            "GitHub Actions"
+          ],
+          linkLive: "https://open.spotify.com/show/504MGJgBqPR2B2kNo1V8MG",
+          linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse"
+        },
+        {
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
-          description: "Serverless automated pipeline for concurrent scraping, deduplication, and real-time Telegram news delivery, built with Go Goroutines, Turso (libSQL), and GitHub Actions.",
+          description: "An automated news aggregation service that collects articles concurrently from multiple sources, uses cloud persistence to prevent duplicate notifications, and delivers updates via Telegram.",  
           tech: ["Go (Golang)", "Turso (libSQL)", "GitHub Actions", "Telegram API"],
           linkLive: "https://t.me/vascaonews",
           linkGithub: "https://github.com/eliasmaia/vasco-news-engine"
         },
         {
-          title: "Vida & Saúde Clinic",
-          category: "Web / Landing Page",
-          description: "High-performance medical landing page with responsive design, Open Graph support, advanced SEO, and a 100 Lighthouse score.",
-          tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Vercel"],
-          linkLive: "https://clinicavidaesaude.vercel.app",
-          linkGithub: "https://github.com/eliasmaia/landing-page-clinica"
+          title: "Go Shortener",
+          category: "Backend / Go",
+          description: "High-performance, low-latency URL shortener built in Go for efficient link management.",
+          tech: ["Go (Golang)", "REST API", "Backend"],
+          linkLive: null,
+          linkGithub: "https://github.com/eliasmaia/goshortener"
         },
         {
           title: "Movies Wrapped",
@@ -212,17 +242,17 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/movies_wrapped"
         },
         {
-          title: "Go Shortener",
-          category: "Backend / Go",
-          description: "High-performance, low-latency URL shortener built in Go for efficient link management.",
-          tech: ["Go (Golang)", "REST API", "Backend"],
-          linkLive: null,
-          linkGithub: "https://github.com/eliasmaia/goshortener"
+          title: "Vida & Saúde Clinic",
+          category: "Web / Landing Page",
+          description: "High-performance medical landing page with responsive design, Open Graph support, advanced SEO, and a 100 Lighthouse score.",
+          tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Vercel"],
+          linkLive: "https://clinicavidaesaude.vercel.app",
+          linkGithub: "https://github.com/eliasmaia/landing-page-clinica"
         }
       ]
     },
     footer: {
-      rights: "Elias Maia. All rights reserved.",
+      rights: "Elias Moraes. All rights reserved.",
       contactText: "Looking to build a project or discuss an engineering opportunity?",
       email: "eeliasmaia@gmail.com",
       linkedin: "https://www.linkedin.com/in/elias-de-moraes-neto/",

@@ -16,7 +16,7 @@ export default function Home() {
             href="#home"
             className="text-xl font-bold tracking-tight"
           >
-            Elias Maia
+            Elias Moraes
             <span className="text-teal-400">.dev</span>
           </a>
 

@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Elias Maia | Engenheiro de Software & Desenvolvedor Web",
+    default: "Elias Moraes | Engenheiro de Software",
     template: "%s | Elias Moraes",
   },
   description:
@@ -35,17 +35,17 @@ export const metadata: Metadata = {
     "Tailwind CSS",
     "Automação",
   ],
-  authors: [{ name: "Elias Maia", url: "https://github.com/eliasmaia" }],
-  creator: "Elias Maia",
+  authors: [{ name: "Elias Moraes", url: "https://github.com/eliasmaia" }],
+  creator: "Elias Moraes",
   openGraph: {
     type: "website",
     locale: "pt_BR",
     alternateLocale: "en_US",
     url: "https://eliasmoraes.vercel.app",
-    title: "Elias Maia | Engenheiro de Software",
+    title: "Elias Moraes | Engenheiro de Software",
     description:
-      "Mais de 8 anos transformando código em soluções de alto impacto. Veja meus projetos e entre em contato.",
-    siteName: "Elias Maia Portfolio",
+      "Engenheiro de software com experiência em desenvolvimento backend, APIs, infraestrutura em nuvem, automação e inteligência artificial aplicada.",
+    siteName: "Elias Moraes - Portfolio",
   },
   robots: {
     index: true,
