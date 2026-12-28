@@ -2,6 +2,9 @@
 
 import { useState } from 'react';
 import { content, Language } from '@/data/content';
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Skills from "@/components/Skills";
 
 export default function Home() {
   const [lang, setLang] = useState<Language>('pt');
@@ -10,80 +13,12 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-slate-950 text-white">
       {/* HEADER / NAVBAR */}
-      <header className="border-b border-slate-800">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-          <a
-            href="#home"
-            className="text-xl font-bold tracking-tight"
-          >
-            Elias Moraes
-            <span className="text-teal-400">.dev</span>
-          </a>
 
-          {/* Languages Alternator */}
-          <div className="flex items-center gap-1 rounded-full border border-slate-700 bg-slate-900 p-1">
-            <button
-              type="button"
-              onClick={() => setLang('pt')}
-              className={`rounded-full px-3 py-1 font-medium transition-colors ${
-                lang === 'pt'
-                  ? 'bg-teal-500 text-slate-950'
-                  : 'text-slate-400 hover:text-white'
-              }`}
-            >
-              PT
-            </button>
+      <Header lang={lang} onLanguageChange={setLang} />
+      
+      <Hero content={t.hero} />
 
-            <button
-              type="button"
-              onClick={() => setLang('en')}
-              className={`rounded-full px-3 py-1 font-medium transition-colors ${
-                lang === 'en'
-                  ? 'bg-teal-500 text-slate-950'
-                  : 'text-slate-400 hover:text-white'
-              }`}
-            >
-              EN
-            </button>
-          </div>
-        </div>
-      </header>
-
-      {/* HERO SECTION */}
-      <section
-        id="home"
-        className="mx-auto flex min-h-[70vh] max-w-6xl flex-col justify-center px-6 py-20"
-      >
-        <div className="max-w-4xl">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-teal-400">
-            {t.hero.role}
-          </p>
-
-          <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-            {t.hero.headline}
-          </h1>
-
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-400">
-            {t.hero.subtext}
-          </p>
-
-          <div className="mt-8 flex flex-wrap gap-4">
-            <a
-              href="#projects"
-              className="rounded-lg bg-teal-500 px-6 py-3 font-semibold text-slate-950 transition-colors hover:bg-teal-400"
-            >
-              {t.hero.ctaProjects}
-            </a>
-
-            <a
-              href="#contact"
-              className="rounded-lg border border-slate-700 px-6 py-3 font-semibold text-white transition-colors hover:border-teal-500 hover:text-teal-400"
-            >
-              {t.hero.ctaContact}
-            </a>
-          </div>
-        </div>
-      </section>
+      <Skills content={t.skills} />
 
       {/* Technologies & Stack section */}
       <section
