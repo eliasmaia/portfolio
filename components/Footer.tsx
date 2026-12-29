@@ -23,7 +23,7 @@ export default function Footer({
           <div className="flex items-center gap-3 text-sm font-medium">
 
             <span className="mr-1 text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Contato:
+              {content.contactLabel}
             </span>
 
             {content.email && (
@@ -31,7 +31,7 @@ export default function Footer({
                 href={`mailto:${content.email}`}
                 className="rounded-lg border border-slate-800 bg-slate-900 px-3 py-1.5 text-slate-300 transition-colors hover:border-teal-500/50 hover:bg-slate-800 hover:text-teal-400"
               >
-                E-mail
+                {content.emailLabel}
               </a>
             )}
 

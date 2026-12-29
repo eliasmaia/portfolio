@@ -26,10 +26,12 @@ export interface Project {
     tech: string[];
     linkLive: string | null;
     linkGithub: string | null;
+    liveLabel?: string;
 }
 
 export interface ProjectsContent {
     title: string;
+    labels: ProjectLinkLabels;
     items: Project[];
 }
 
@@ -63,16 +65,29 @@ export interface ServicesContent {
 export interface FooterContent {
   rights: string;
   contactText: string;
+  contactLabel: string;
+  emailLabel: string;
   email: string;
   linkedin: string;
   github: string;
 }
 
 export interface PortfolioContent {
+    seo: SeoContent;
     hero: HeroContent;
     skills: SkillsContent;
     projects: ProjectsContent;
     highlights: HighlightsContent;
     services: ServicesContent;
     footer: FooterContent;
+}
+
+export interface SeoContent {
+    title: string;
+    description: string;
+}
+
+export interface ProjectLinkLabels {
+  liveDemo: string;
+  sourceCode: string;
 }

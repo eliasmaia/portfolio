@@ -21,7 +21,7 @@ export default function Projects({content,}: ProjectsProps) {
         <div className="mt-10 grid gap-6 md:grid-cols-2">
 
           {content.items.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+            <ProjectCard key={project.id} project={project} labels={content.labels}/>
           ))}
 
         </div>

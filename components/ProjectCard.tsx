@@ -1,11 +1,12 @@
 
-import type { Project } from "@/types/portfolio";
+import type { Project, ProjectLinkLabels } from "@/types/portfolio";
 
 interface ProjectCardProps {
   project: Project;
+  labels: ProjectLinkLabels;
 }
 
-export default function ProjectCard({project,}: ProjectCardProps) {
+export default function ProjectCard({project,labels,}: ProjectCardProps) {
   return (
     <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6 transition-colors hover:border-slate-700">
 
@@ -42,7 +43,7 @@ export default function ProjectCard({project,}: ProjectCardProps) {
               rel="noopener noreferrer"
               className="font-medium text-teal-400 transition-colors hover:text-teal-300"
             >
-              Live Demo ↗
+              {project.liveLabel ?? labels.liveDemo } ↗
             </a>
           )}
 
@@ -53,7 +54,7 @@ export default function ProjectCard({project,}: ProjectCardProps) {
               rel="noopener noreferrer"
               className="font-medium text-slate-300 transition-colors hover:text-white"
             >
-              GitHub Repository ↗
+              {labels.sourceCode} ↗
             </a>
           )}
 

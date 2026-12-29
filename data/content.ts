@@ -2,6 +2,10 @@ import type { Language, PortfolioContent } from "@/types/portfolio";
 
 export const content = {
   pt: {
+    seo: {
+      title: "Elias Moraes | Engenheiro de Software",
+      description: "Engenheiro de software com experiência em desenvolvimento backend, PHP, Laravel, APIs REST, infraestrutura em nuvem, automação e inteligência artificial aplicada."
+    },
     hero: {
       role: "Engenheiro de Software | Desenvolvedor Backend",
       headline: "Desenvolvimento software confiável para resolver problemas reais.",
@@ -72,6 +76,10 @@ export const content = {
     },
     projects: {
       title: "Projetos em Destaque",
+      labels: {
+        liveDemo: "Ver projeto",
+        sourceCode: "Código-fonte",
+      },
       items: [
         {
           id: "teresina-daily-pulse",
@@ -87,7 +95,8 @@ export const content = {
             "GitHub Actions"
           ],
           linkLive: "https://open.spotify.com/show/504MGJgBqPR2B2kNo1V8MG",
-          linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse"
+          linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse",
+          liveLabel: "Ouvir podcast"
         },
         {
           id: "vasco-news-engine",
@@ -96,7 +105,8 @@ export const content = {
           description: "Serviço automatizado de agregação de notícias que realiza coleta concorrente em múltiplas fontes, utiliza persistência em nuvem para evitar notificações duplicadas e distribui atualizações via Telegram.",
           tech: ["Go (Golang)", "Turso (libSQL)", "GitHub Actions", "Telegram API"],
           linkLive: "https://t.me/vascaonews",
-          linkGithub: "https://github.com/eliasmaia/vasco-news-engine"
+          linkGithub: "https://github.com/eliasmaia/vasco-news-engine",
+          liveLabel: "Ver canal no Telegram"
         },
         {
           id: "go-shortener",
@@ -114,7 +124,8 @@ export const content = {
           description: "Aplicação para compilação e visualização de estatísticas personalizadas sobre consumo de filmes utilizando APIs de dados.",
           tech: ["Python", "API Integration", "Data Processing"],
           linkLive: "https://movieswrapped.streamlit.app/",
-          linkGithub: "https://github.com/eliasmaia/movies_wrapped"
+          linkGithub: "https://github.com/eliasmaia/movies_wrapped",
+          liveLabel: "Abrir aplicação"
         },
         {
           id: "clinica-vida-saude",
@@ -123,19 +134,26 @@ export const content = {
           description: "Landing page médica de alta performance com design responsivo, suporte a Open Graph, SEO avançado e nota 100 no Google Lighthouse.",
           tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Vercel"],
           linkLive: "https://clinicavidaesaude.vercel.app",
-          linkGithub: "https://github.com/eliasmaia/landing-page-clinica"
+          linkGithub: "https://github.com/eliasmaia/landing-page-clinica",
+          liveLabel: "Visitar site"
         }
       ]
     },
     footer: {
       rights: "Elias Moraes. Todos os direitos reservados.",
       contactText: "Quer desenvolver um projeto ou discutir uma oportunidade?",
+      contactLabel: "Contato:",
+      emailLabel: "E-mail",
       email: "eeliasmaia@gmail.com",
       linkedin: "https://www.linkedin.com/in/elias-de-moraes-neto/",
       github: "https://github.com/eliasmaia"
     }
   },
   en: {
+    seo: {
+      title: "Elias Moraes | Software Engineer",
+      description: "Software engineer experienced in backend development, PHP, Laravel, REST APIs, cloud infrastructure, automation, and applied artificial intelligence."
+    },
     hero: {
       role: "Software Engineer | Backend Developer",
       headline: "Building reliable software that solves real problems.",
@@ -206,6 +224,10 @@ export const content = {
     },
     projects: {
       title: "Featured Projects",
+      labels: {
+        liveDemo: "View project",
+        sourceCode: "Source code",
+      },
       items: [
         {
           id: "teresina-daily-pulse",
@@ -221,7 +243,8 @@ export const content = {
             "GitHub Actions"
           ],
           linkLive: "https://open.spotify.com/show/504MGJgBqPR2B2kNo1V8MG",
-          linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse"
+          linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse",
+          liveLabel: "Listen to podcast"
         },
         {
           id: "vasco-news-engine",
@@ -230,7 +253,8 @@ export const content = {
           description: "An automated news aggregation service that collects articles concurrently from multiple sources, uses cloud persistence to prevent duplicate notifications, and delivers updates via Telegram.",  
           tech: ["Go (Golang)", "Turso (libSQL)", "GitHub Actions", "Telegram API"],
           linkLive: "https://t.me/vascaonews",
-          linkGithub: "https://github.com/eliasmaia/vasco-news-engine"
+          linkGithub: "https://github.com/eliasmaia/vasco-news-engine",
+          liveLabel: "View Telegram channel"
         },
         {
           id: "go-shortener",
@@ -248,7 +272,8 @@ export const content = {
           description: "Application for compiling and visualizing personalized movie consumption statistics using external data APIs.",
           tech: ["Python", "API Integration", "Data Processing"],
           linkLive: "https://movieswrapped.streamlit.app/",
-          linkGithub: "https://github.com/eliasmaia/movies_wrapped"
+          linkGithub: "https://github.com/eliasmaia/movies_wrapped",
+          liveLabel: "Open application"
         },
         {
           id: "clinica-vida-saude",
@@ -257,16 +282,23 @@ export const content = {
           description: "High-performance medical landing page with responsive design, Open Graph support, advanced SEO, and a 100 Lighthouse score.",
           tech: ["Next.js 14", "TypeScript", "Tailwind CSS", "Vercel"],
           linkLive: "https://clinicavidaesaude.vercel.app",
-          linkGithub: "https://github.com/eliasmaia/landing-page-clinica"
+          linkGithub: "https://github.com/eliasmaia/landing-page-clinica",
+          liveLabel: "Visit website"
         }
       ]
     },
     footer: {
       rights: "Elias Moraes. All rights reserved.",
       contactText: "Looking to build a project or discuss an engineering opportunity?",
+      contactLabel: "Contact:",
+      emailLabel: "Email",
       email: "eeliasmaia@gmail.com",
       linkedin: "https://www.linkedin.com/in/elias-de-moraes-neto/",
       github: "https://github.com/eliasmaia"
     }
   }
 } satisfies Record<Language, PortfolioContent>;
+
+export function isLanguage(locale: string): locale is Language {
+  return Object.prototype.hasOwnProperty.call(content, locale);
+}
