@@ -5,6 +5,7 @@ import { content, Language } from '@/data/content';
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Skills from "@/components/Skills";
+import Projects from "@/components/Projects";
 
 export default function Home() {
   const [lang, setLang] = useState<Language>('pt');
@@ -20,111 +21,8 @@ export default function Home() {
 
       <Skills content={t.skills} />
 
-      {/* Technologies & Stack section */}
-      <section
-        id="skills"
-        className="border-t border-slate-800 bg-slate-900/20 px-6 py-20"
-      >
-        <div className="mx-auto max-w-6xl">
-          <h2 className="text-3xl font-bold sm:text-4xl">
-            {t.skills.title}
-          </h2>
+      <Projects content={t.projects} />
 
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {t.skills.categories.map((category, idx) => (
-              <div
-                key={`${category.name}-${idx}`}
-                className="rounded-2xl border border-slate-800 bg-slate-950 p-6 transition-colors hover:border-slate-700"
-              >
-                <h3 className="text-lg font-semibold text-teal-400">
-                  {category.name}
-                </h3>
-
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {category.items.map((tech, tIdx) => (
-                    <span
-                      key={`${tech}-${tIdx}`}
-                      className="rounded-md border border-slate-800 bg-slate-900 px-3 py-1.5 text-sm font-medium text-slate-200"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Projects Section */}
-      <section
-        id="projects"
-        className="border-t border-slate-800 bg-slate-900/40 px-6 py-20"
-      >
-        <div className="mx-auto max-w-6xl">
-          <h2 className="text-3xl font-bold sm:text-4xl">
-            {t.projects.title}
-          </h2>
-
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {t.projects.items.map((project, index) => (
-              <article
-                key={`${project.title}-${index}`}
-                className="rounded-2xl border border-slate-800 bg-slate-950 p-6 transition-colors hover:border-slate-700"
-              >
-                <p className="text-sm font-medium text-teal-400">
-                  {project.category}
-                </p>
-
-                <h3 className="mt-2 text-2xl font-bold">
-                  {project.title}
-                </h3>
-
-                <p className="mt-4 leading-relaxed text-slate-400">
-                  {project.description}
-                </p>
-
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {project.tech.map((tech, tIndex) => (
-                    <span
-                      key={`${tech}-${tIndex}`}
-                      className="rounded-full bg-slate-800 px-3 py-1 text-sm text-slate-300"
-                    >
-                      {tech}
-                    </span>
-                  ))}
-                </div>
-
-                {(project.linkLive || project.linkGithub) && (
-                  <div className="mt-6 flex flex-wrap gap-4">
-                    {project.linkLive && (
-                      <a
-                        href={project.linkLive}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-medium text-teal-400 transition-colors hover:text-teal-300"
-                      >
-                        Live Demo ↗
-                      </a>
-                    )}
-
-                    {project.linkGithub && (
-                      <a
-                        href={project.linkGithub}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-medium text-slate-300 transition-colors hover:text-white"
-                      >
-                        GitHub Repository ↗
-                      </a>
-                    )}
-                  </div>
-                )}
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Highlights & languages section */}
       <section id="highlights" className="border-t border-slate-800 bg-slate-900/10 px-6 py-20">

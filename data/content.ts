@@ -74,6 +74,7 @@ export const content = {
       title: "Projetos em Destaque",
       items: [
         {
+          id: "teresina-daily-pulse",
           title: "Teresina Daily Pulse",
           category: "Engenharia de IA / Automação",
           description: "Pipeline automatizado que transforma notícias locais em episódios diários de podcast, utilizando embeddings para deduplicação semântica, LLMs com validação de saídas estruturadas, síntese de voz e publicação via RSS.",
@@ -89,6 +90,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse"
         },
         {
+          id: "vasco-news-engine",
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
           description: "Serviço automatizado de agregação de notícias que realiza coleta concorrente em múltiplas fontes, utiliza persistência em nuvem para evitar notificações duplicadas e distribui atualizações via Telegram.",
@@ -97,6 +99,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/vasco-news-engine"
         },
         {
+          id: "go-shortener",
           title: "Go Shortener",
           category: "Backend / Go",
           description: "Encurtador de URLs de alta performance e baixa latência desenvolvido em Go para gerenciamento eficiente de links.",
@@ -105,6 +108,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/goshortener"
         },
         {
+          id: "movies-wrapped",
           title: "Movies Wrapped",
           category: "Python / Data & API",
           description: "Aplicação para compilação e visualização de estatísticas personalizadas sobre consumo de filmes utilizando APIs de dados.",
@@ -113,6 +117,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/movies_wrapped"
         },
         {
+          id: "clinica-vida-saude",
           title: "Clínica Vida & Saúde",
           category: "Web / Landing Page",
           description: "Landing page médica de alta performance com design responsivo, suporte a Open Graph, SEO avançado e nota 100 no Google Lighthouse.",
@@ -203,6 +208,7 @@ export const content = {
       title: "Featured Projects",
       items: [
         {
+          id: "teresina-daily-pulse",
           title: "Teresina Daily Pulse",
           category: "AI Engineering / Automation",
           description: "An automated news-to-podcast pipeline that uses vector embeddings for semantic deduplication, LLMs with structured output validation, text-to-speech, and scheduled publication through RSS.",
@@ -218,6 +224,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse"
         },
         {
+          id: "vasco-news-engine",
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
           description: "An automated news aggregation service that collects articles concurrently from multiple sources, uses cloud persistence to prevent duplicate notifications, and delivers updates via Telegram.",  
@@ -226,6 +233,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/vasco-news-engine"
         },
         {
+          id: "go-shortener",
           title: "Go Shortener",
           category: "Backend / Go",
           description: "High-performance, low-latency URL shortener built in Go for efficient link management.",
@@ -234,6 +242,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/goshortener"
         },
         {
+          id: "movies-wrapped",
           title: "Movies Wrapped",
           category: "Python / Data & API",
           description: "Application for compiling and visualizing personalized movie consumption statistics using external data APIs.",
@@ -242,6 +251,7 @@ export const content = {
           linkGithub: "https://github.com/eliasmaia/movies_wrapped"
         },
         {
+          id: "clinica-vida-saude",
           title: "Vida & Saúde Clinic",
           category: "Web / Landing Page",
           description: "High-performance medical landing page with responsive design, Open Graph support, advanced SEO, and a 100 Lighthouse score.",
