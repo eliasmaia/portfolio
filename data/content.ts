@@ -1,4 +1,4 @@
-export type Language = 'pt' | 'en';
+import type { Language, PortfolioContent } from "@/types/portfolio";
 
 export const content = {
   pt: {
@@ -269,4 +269,4 @@ export const content = {
       github: "https://github.com/eliasmaia"
     }
   }
-};
+} satisfies Record<Language, PortfolioContent>;

@@ -1,4 +1,4 @@
-import type { Language } from "@/data/content";
+import type { Language } from "@/types/portfolio";
 
 interface HeaderProps {
   lang: Language;
