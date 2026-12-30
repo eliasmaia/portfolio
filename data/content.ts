@@ -23,55 +23,86 @@ export const content = {
     experience: {
       title: "Experiência profissional",
       items: [
-        {
-          id: "compassion-international",
-          company: "Compassion International",
-          role: "Software Engineer III",
-          period: "Mar 2023 – Out 2025",
-          location: "Remoto · Equipe internacional",
-          summary: "Desenvolvimento de soluções de software para a região da América Latina e Caribe.",
-          achievements: [
-            "Participação na construção de uma nova aplicação web, desde sua concepção até a implantação em produção.",
-            "Desenvolvimento de funcionalidades, dashboards, filtros, relatórios e exportação de dados.",
-            "Utilização de infraestrutura em nuvem, Infrastructure as Code e pipelines de CI/CD.",
-            "Colaboração diária em inglês e espanhol com uma equipe multicultural."
-          ],
-          tech: [
-            "PHP",
-            "Laravel",
-            "Livewire",
-            "Tailwind CSS",
-            "AWS",
-            "Terraform",
-            "GitLab CI/CD",
-            "MySQL",
-            "Snowflake"
-          ]
+          {
+            id: "r-damasio",
+            company: "R Damásio",
+            role: "Analista de Projetos",
+            period: "Dez 2025 – Abr 2026",
+            location: "Teresina, Brasil · Presencial",
+            summary:
+              "Atuação em arquitetura de processos, automação e integrações entre sistemas corporativos.",
+            achievements: [
+              "Mapeamento e modelagem de processos operacionais de diferentes áreas utilizando BPMN 2.0.",
+              "Desenvolvimento de provas de conceito de orquestração de processos com Camunda e Spring Boot.",
+              "Elaboração de especificações técnicas para integrações entre sistemas corporativos.",
+            ],
+            tech: ["BPMN 2.0", "Camunda", "Java", "Spring Boot"],
+          },
+          {
+            id: "compassion-international",
+            company: "Compassion International",
+            role: "Software Engineer III",
+            period: "Mar 2023 – Out 2025",
+            location: "Remoto · Equipe internacional",
+            summary: "Desenvolvimento de soluções de software para a região da América Latina e Caribe.",
+            achievements: [
+              "Participação na construção de uma nova aplicação web, desde sua concepção até a implantação em produção.",
+              "Desenvolvimento de funcionalidades, dashboards, filtros, relatórios e exportação de dados.",
+              "Utilização de infraestrutura em nuvem, Infrastructure as Code e pipelines de CI/CD.",
+              "Colaboração diária em inglês e espanhol com uma equipe multicultural."
+            ],
+            tech: [
+              "PHP",
+              "Laravel",
+              "Livewire",
+              "Tailwind CSS",
+              "AWS",
+              "Terraform",
+              "GitLab CI/CD",
+              "MySQL",
+              "Snowflake"
+            ]
+          },
+          {
+            id: "dot-digital-group",
+            company: "DOT Digital Group",
+            role: "Analista Desenvolvedor Júnior",
+            period: "Nov 2019 – Ago 2022",
+            location: "Florianópolis · Predominantemente remoto",
+            summary: "Desenvolvimento e manutenção de plataformas de educação digital, portais e aplicações web.",
+            achievements: [
+              "Evolução e manutenção de aplicações utilizando diferentes frameworks PHP.",
+              "Desenvolvimento de funcionalidades e relatórios para plataformas de educação a distância.",
+              "Colaboração com desenvolvedores, designers, profissionais de QA e gestores de projeto."
+            ],
+            tech: [
+              "PHP",
+              "Laravel",
+              "Symfony",
+              "Yii2",
+              "CakePHP",
+              "CraftCMS",
+              "Jaspersoft"
+            ]
+          },
+          {
+            id: "dex-solucoes",
+            company: "DEX Soluções",
+            role: "Desenvolvedor Full Stack",
+            period: "Jun 2018 – Set 2019",
+            location: "Teresina, Brasil · Presencial",
+            summary:
+              "Desenvolvimento de sistemas web, portais, APIs REST e aplicações mobile.",
+            achievements: [
+              "Desenvolvimento de sistemas e portais utilizando PHP e Symfony.",
+              "Desenvolvimento de aplicativos mobile utilizando React Native e Redux.",
+              "Gerenciamento de demandas e entregas em múltiplos projetos.",
+            ],
+            tech: ["PHP", "Symfony", "REST APIs", "React Native", "Redux"],
+          },
+        ]
         },
-        {
-          id: "dot-digital-group",
-          company: "DOT Digital Group",
-          role: "Analista Desenvolvedor Júnior",
-          period: "Nov 2019 – Ago 2022",
-          location: "Florianópolis · Predominantemente remoto",
-          summary: "Desenvolvimento e manutenção de plataformas de educação digital, portais e aplicações web.",
-          achievements: [
-            "Evolução e manutenção de aplicações utilizando diferentes frameworks PHP.",
-            "Desenvolvimento de funcionalidades e relatórios para plataformas de educação a distância.",
-            "Colaboração com desenvolvedores, designers, profissionais de QA e gestores de projeto."
-          ],
-          tech: [
-            "PHP",
-            "Laravel",
-            "Symfony",
-            "Yii2",
-            "CakePHP",
-            "CraftCMS",
-            "Jaspersoft"
-              ]
-            }
-          ]
-        },
+        
     skills: {
       title: "Tecnologias & Ferramentas",
       categories: [
@@ -122,7 +153,8 @@ export const content = {
         {
           id: "ufpi",
           institution: "Universidade Federal do Piauí",
-          qualification: "Bacharelado em Ciência da Computação"
+          qualification: "Bacharelado em Ciência da Computação",
+          period: "2012 - 2017"
         },
         {
           id: "university-of-oregon",
@@ -134,7 +166,7 @@ export const content = {
           id: "arizona-state-university",
           institution: "Arizona State University",
           qualification: "Workshop de Startup Entrepreneurship",
-          period: "2016"
+          period: "Junho - Julho de 2016"
         }
       ]
     },
@@ -253,6 +285,21 @@ export const content = {
       title: "Professional experience",
       items: [
         {
+          id: "r-damasio",
+          company: "R Damásio",
+          role: "Project Analyst",
+          period: "Dec 2025 – Apr 2026",
+          location: "Teresina, Brazil · On-site",
+          summary:
+            "Worked on process architecture, automation, and enterprise system integrations.",
+          achievements: [
+            "Mapped and modeled cross-functional business processes using BPMN 2.0.",
+            "Developed process orchestration proofs of concept using Camunda and Spring Boot.",
+            "Authored technical specifications for enterprise system integrations.",
+          ],
+          tech: ["BPMN 2.0", "Camunda", "Java", "Spring Boot"],
+        },
+        {
           id: "compassion-international",
           company: "Compassion International",
           role: "Software Engineer III",
@@ -298,7 +345,22 @@ export const content = {
             "CraftCMS",
             "Jaspersoft"
           ]
-        }
+        },
+        {
+          id: "dex-solucoes",
+          company: "DEX Soluções",
+          role: "Full Stack Developer",
+          period: "Jun 2018 – Sep 2019",
+          location: "Teresina, Brazil · On-site",
+          summary:
+            "Developed web applications, portals, REST APIs, and mobile applications.",
+          achievements: [
+            "Developed web systems and portals using PHP and Symfony.",
+            "Built mobile applications using React Native and Redux.",
+            "Managed requirements and deliverables across multiple concurrent projects.",
+          ],
+          tech: ["PHP", "Symfony", "REST APIs", "React Native", "Redux"],
+        },
       ]
     },
     skills: {
@@ -351,7 +413,8 @@ export const content = {
         {
           id: "ufpi",
           institution: "Federal University of Piauí",
-          qualification: "B.Sc. in Computer Science"
+          qualification: "B.Sc. in Computer Science",
+          period: "2012-2017"
         },
         {
           id: "university-of-oregon",
@@ -363,7 +426,7 @@ export const content = {
           id: "arizona-state-university",
           institution: "Arizona State University",
           qualification: "Startup Entrepreneurship Workshop",
-          period: "2016"
+          period: "June - July 2016"
         }
       ]
     },
