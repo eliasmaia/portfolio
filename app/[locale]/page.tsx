@@ -61,17 +61,21 @@ export default async function Home({params} : PageProps) {
   const localizedContent = content[locale];
 
   return (
-    <main className="min-h-screen bg-slate-950 text-white">
-      <Header lang={locale} />      
-      <Hero content={localizedContent.hero} />
-      <About content={localizedContent.about} />
-      <Experience content={localizedContent.experience} />
-      <Skills content={localizedContent.skills} />
-      <Education content={localizedContent.education} />
-      <Projects content={localizedContent.projects} />
-      <Highlights content={localizedContent.highlights} />
-      <Services content={localizedContent.services} />
-      <Footer content={localizedContent.footer} />  
-    </main>
+    <div className="flex min-h-screen flex-col">
+      <Header lang={locale} />
+
+      <main id="main-content" className="flex-1">
+        <Hero content={localizedContent.hero} />
+        <About content={localizedContent.about} />
+        <Experience content={localizedContent.experience} />
+        <Skills content={localizedContent.skills} />
+        <Education content={localizedContent.education} />
+        <Projects content={localizedContent.projects} />
+        <Highlights content={localizedContent.highlights} />
+        <Services content={localizedContent.services} />
+      </main>
+
+      <Footer content={localizedContent.footer} />
+    </div>
   );
 }

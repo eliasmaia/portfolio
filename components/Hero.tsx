@@ -8,37 +8,40 @@ export default function Hero({ content }: HeroProps) {
   return (
     <section
       id="home"
-      className="mx-auto flex min-h-[70vh] max-w-6xl flex-col justify-center px-6 py-20"
+      aria-labelledby="hero-title"
+      className="portfolio-container py-20 sm:py-28"
     >
-      <div className="max-w-4xl">
-        <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-teal-400">
+        <p className="text-sm font-medium text-accent sm:text-base">
           {content.role}
         </p>
 
-        <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-6xl">
-          {content.headline}
+        <h1 id="hero-title" className="mt-4 text-5xl font-bold tracking-tight text-ink sm:text-6xl lg:text-7xl">
+          Elias Moraes
         </h1>
 
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-400">
+        <p className="mt-6 max-w-2xl text-2xl font-medium leading-snug text-ink sm:text-3xl">
+          {content.headline}
+        </p>
+
+        <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
           {content.subtext}
         </p>
 
         <div className="mt-8 flex flex-wrap gap-4">
           <a
             href="#projects"
-            className="rounded-lg bg-teal-500 px-6 py-3 font-semibold text-slate-950 transition-colors hover:bg-teal-400"
+            className="rounded-lg bg-accent px-6 py-3 font-semibold text-canvas transition-colors hover:bg-accent"
           >
             {content.ctaProjects}
           </a>
 
           <a
             href="#contact"
-            className="rounded-lg border border-slate-700 px-6 py-3 font-semibold text-white transition-colors hover:border-teal-500 hover:text-teal-400"
+            className="rounded-lg border border-edge px-6 py-3 font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
           >
             {content.ctaContact}
           </a>
         </div>
-      </div>
     </section>
   );
 }

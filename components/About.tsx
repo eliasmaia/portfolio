@@ -9,11 +9,11 @@ export default function About({ content }: AboutProps) {
   return (
     <section
       id="about"
-      className="border-t border-slate-800 px-6 py-20"
+      className="portfolio-container section-spacing px-6 py-20"
     >
       <div className="mx-auto max-w-6xl">
 
-        <h2 className="text-3xl font-bold sm:text-4xl">
+        <h2 className="section-heading text-3xl font-bold sm:text-4xl">
           {content.title}
         </h2>
 
@@ -21,7 +21,7 @@ export default function About({ content }: AboutProps) {
           {content.paragraphs.map((paragraph) => (
             <p
               key={paragraph}
-              className="text-lg leading-relaxed text-slate-400"
+              className="text-lg leading-relaxed text-muted"
             >
               {paragraph}
             </p>

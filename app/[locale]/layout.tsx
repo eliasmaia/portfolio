@@ -47,10 +47,7 @@ interface RootLayoutProps {
   params: Promise<{ locale: string }>;
 }
 
-export default async function RootLayout({
-  children,
-  params,
-}: RootLayoutProps) {
+export default async function RootLayout({children,params,}: RootLayoutProps) {
   const { locale } = await params;
 
   if (!isLanguage(locale)) {
@@ -62,7 +59,7 @@ export default async function RootLayout({
       lang={locale === "pt" ? "pt-BR" : "en"}
       className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-slate-950 text-slate-100">
+      <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased bg-canvas text-ink`}>
         {children}
       </body>
     </html>
