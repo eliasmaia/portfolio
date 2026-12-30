@@ -75,9 +75,12 @@ export interface FooterContent {
 export interface PortfolioContent {
     seo: SeoContent;
     hero: HeroContent;
+    about: AboutContent;
+    experience: ExperienceContent;
     skills: SkillsContent;
     projects: ProjectsContent;
     highlights: HighlightsContent;
+    education: EducationContent;
     services: ServicesContent;
     footer: FooterContent;
 }
@@ -90,4 +93,37 @@ export interface SeoContent {
 export interface ProjectLinkLabels {
   liveDemo: string;
   sourceCode: string;
+}
+
+export interface AboutContent {
+  title: string;
+  paragraphs: string[];
+}
+
+export interface ExperienceItem {
+  id: string;
+  company: string;
+  role: string;
+  period: string;
+  location: string;
+  summary: string;
+  achievements: string[];
+  tech: string[];
+}
+
+export interface ExperienceContent {
+  title: string;
+  items: ExperienceItem[];
+}
+
+export interface EducationItem {
+  id: string;
+  institution: string;
+  qualification: string;
+  period?: string;
+}
+
+export interface EducationContent {
+  title: string;
+  items: EducationItem[];
 }

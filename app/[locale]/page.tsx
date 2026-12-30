@@ -2,7 +2,9 @@ import { notFound } from 'next/navigation';
 
 import { content, isLanguage } from '@/data/content';
 import type { Metadata } from "next";
-
+import About from "@/components/About";
+import Experience from "@/components/Experience";
+import Education from "@/components/Education";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Skills from "@/components/Skills";
@@ -62,7 +64,10 @@ export default async function Home({params} : PageProps) {
     <main className="min-h-screen bg-slate-950 text-white">
       <Header lang={locale} />      
       <Hero content={localizedContent.hero} />
+      <About content={localizedContent.about} />
+      <Experience content={localizedContent.experience} />
       <Skills content={localizedContent.skills} />
+      <Education content={localizedContent.education} />
       <Projects content={localizedContent.projects} />
       <Highlights content={localizedContent.highlights} />
       <Services content={localizedContent.services} />

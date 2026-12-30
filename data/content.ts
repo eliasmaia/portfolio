@@ -13,6 +13,65 @@ export const content = {
       ctaProjects: "Explorar Projetos",
       ctaContact: "Entre em Contato",
     },
+    about: {
+      title: "Sobre mim",
+      paragraphs: [
+        "Sou engenheiro de software brasileiro, formado em Ciência da Computação, com mais de sete anos de experiência em desenvolvimento de software. Trabalhei em equipes distribuídas e multiculturais, contribuindo para soluções nas áreas de educação, desenvolvimento social e operações empresariais.",
+        "Minha trajetória profissional está concentrada no desenvolvimento backend com PHP e Laravel. Também desenvolvo projetos independentes explorando automação, sistemas concorrentes, processamento de dados e inteligência artificial aplicada."
+      ]
+    },
+    experience: {
+      title: "Experiência profissional",
+      items: [
+        {
+          id: "compassion-international",
+          company: "Compassion International",
+          role: "Software Engineer III",
+          period: "Mar 2023 – Out 2025",
+          location: "Remoto · Equipe internacional",
+          summary: "Desenvolvimento de soluções de software para a região da América Latina e Caribe.",
+          achievements: [
+            "Participação na construção de uma nova aplicação web, desde sua concepção até a implantação em produção.",
+            "Desenvolvimento de funcionalidades, dashboards, filtros, relatórios e exportação de dados.",
+            "Utilização de infraestrutura em nuvem, Infrastructure as Code e pipelines de CI/CD.",
+            "Colaboração diária em inglês e espanhol com uma equipe multicultural."
+          ],
+          tech: [
+            "PHP",
+            "Laravel",
+            "Livewire",
+            "Tailwind CSS",
+            "AWS",
+            "Terraform",
+            "GitLab CI/CD",
+            "MySQL",
+            "Snowflake"
+          ]
+        },
+        {
+          id: "dot-digital-group",
+          company: "DOT Digital Group",
+          role: "Analista Desenvolvedor Júnior",
+          period: "Nov 2019 – Ago 2022",
+          location: "Florianópolis · Predominantemente remoto",
+          summary: "Desenvolvimento e manutenção de plataformas de educação digital, portais e aplicações web.",
+          achievements: [
+            "Evolução e manutenção de aplicações utilizando diferentes frameworks PHP.",
+            "Desenvolvimento de funcionalidades e relatórios para plataformas de educação a distância.",
+            "Colaboração com desenvolvedores, designers, profissionais de QA e gestores de projeto."
+          ],
+          tech: [
+            "PHP",
+            "Laravel",
+            "Symfony",
+            "Yii2",
+            "CakePHP",
+            "CraftCMS",
+            "Jaspersoft"
+              ]
+            }
+          ]
+        },
     skills: {
       title: "Tecnologias & Ferramentas",
       categories: [
@@ -55,6 +114,28 @@ export const content = {
         { name: "Português", level: "Nativo" },
         { name: "Inglês", level: "Fluente" },
         { name: "Espanhol", level: "Avançado / Quase fluente" }
+      ]
+    },
+    education: {
+      title: "Formação acadêmica",
+      items: [
+        {
+          id: "ufpi",
+          institution: "Universidade Federal do Piauí",
+          qualification: "Bacharelado em Ciência da Computação"
+        },
+        {
+          id: "university-of-oregon",
+          institution: "University of Oregon",
+          qualification: "Intercâmbio acadêmico — Ciência sem Fronteiras",
+          period: "2015–2016"
+        },
+        {
+          id: "arizona-state-university",
+          institution: "Arizona State University",
+          qualification: "Workshop de Startup Entrepreneurship",
+          period: "2016"
+        }
       ]
     },
     services: {
@@ -161,6 +242,65 @@ export const content = {
       ctaProjects: "Explore Projects",
       ctaContact: "Get in Touch",
     },
+    about: {
+      title: "About me",
+      paragraphs: [
+        "I'm a Brazilian software engineer with a Computer Science degree and over seven years of experience in software development. I've worked with distributed and multicultural teams, contributing to solutions in education, social development, and business operations.",
+        "My professional background is primarily in backend development with PHP and Laravel. I also build independent projects exploring automation, concurrent systems, data processing, and applied artificial intelligence."
+      ]
+    },
+    experience: {
+      title: "Professional experience",
+      items: [
+        {
+          id: "compassion-international",
+          company: "Compassion International",
+          role: "Software Engineer III",
+          period: "Mar 2023 – Oct 2025",
+          location: "Remote · International team",
+          summary: "Development of software solutions for Latin America and the Caribbean.",
+          achievements: [
+            "Contributed to building a new web application from initial design through production deployment.",
+            "Developed application features, dashboards, filters, reports, and data exports.",
+            "Worked with cloud infrastructure, Infrastructure as Code, and CI/CD pipelines.",
+            "Collaborated daily in English and Spanish within a multicultural team."
+          ],
+          tech: [
+            "PHP",
+            "Laravel",
+            "Livewire",
+            "Tailwind CSS",
+            "AWS",
+            "Terraform",
+            "GitLab CI/CD",
+            "MySQL",
+            "Snowflake"
+          ]
+        },
+        {
+          id: "dot-digital-group",
+          company: "DOT Digital Group",
+          role: "Junior Software Developer",
+          period: "Nov 2019 – Aug 2022",
+          location: "Florianópolis, Brazil · Primarily remote",
+          summary: "Development and maintenance of digital learning platforms, portals, and web applications.",
+          achievements: [
+            "Maintained and extended applications built with multiple PHP frameworks.",
+            "Developed features and reports for e-learning platforms.",
+            "Collaborated with developers, designers, QA professionals, and project managers."
+          ],
+          tech: [
+            "PHP",
+            "Laravel",
+            "Symfony",
+            "Yii2",
+            "CakePHP",
+            "CraftCMS",
+            "Jaspersoft"
+          ]
+        }
+      ]
+    },
     skills: {
       title: "Technologies & Tech Stack",
       categories: [
@@ -203,6 +343,28 @@ export const content = {
         { name: "Portuguese", level: "Native" },
         { name: "English", level: "Fluent" },
         { name: "Spanish", level: "Advanced / Upper-Intermediate" }
+      ]
+    },
+    education: {
+      title: "Education",
+      items: [
+        {
+          id: "ufpi",
+          institution: "Federal University of Piauí",
+          qualification: "B.Sc. in Computer Science"
+        },
+        {
+          id: "university-of-oregon",
+          institution: "University of Oregon",
+          qualification: "Academic Exchange — Science Without Borders",
+          period: "2015–2016"
+        },
+        {
+          id: "arizona-state-university",
+          institution: "Arizona State University",
+          qualification: "Startup Entrepreneurship Workshop",
+          period: "2016"
+        }
       ]
     },
     services: {
