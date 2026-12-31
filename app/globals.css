@@ -22,13 +22,6 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 @layer components {
   .portfolio-container {
     @apply mx-auto w-full max-w-5xl px-6;
@@ -55,3 +48,18 @@
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+html {
+  scroll-pading-top: 1.5rem;
+}
+
+@media (min-width: 64rem) {
+  html {
+    scroll-pading-top: 6rem;
+  }
+}

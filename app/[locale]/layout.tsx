@@ -57,7 +57,8 @@ export default async function RootLayout({children,params,}: RootLayoutProps) {
   return (
     <html
       lang={locale === "pt" ? "pt-BR" : "en"}
-      className={`${geistSans.variable} ${geistMono.variable} h-full scroll-smooth antialiased`}
+      data-scroll-behavior="smooth"
+      className={`${geistSans.variable} ${geistMono.variable} h-full motion-safe:scroll-smooth antialiased`}
     >
       <body className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased bg-canvas text-ink`}>
         {children}

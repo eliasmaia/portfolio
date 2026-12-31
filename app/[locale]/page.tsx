@@ -62,7 +62,7 @@ export default async function Home({params} : PageProps) {
 
   return (
     <div className="flex min-h-screen flex-col">
-      <Header lang={locale} />
+      <Header lang={locale} content={localizedContent.header} />
 
       <main id="main-content" className="flex-1">
         <Hero content={localizedContent.hero} />

@@ -74,6 +74,7 @@ export interface FooterContent {
 
 export interface PortfolioContent {
     seo: SeoContent;
+    header: HeaderContent;
     hero: HeroContent;
     about: AboutContent;
     experience: ExperienceContent;
@@ -126,4 +127,13 @@ export interface EducationItem {
 export interface EducationContent {
   title: string;
   items: EducationItem[];
+}
+
+export interface HeaderContent {
+  navigationLabel: string;
+  languageLabel: string;
+  about: string;
+  experience: string;
+  projects: string;
+  contact: string;
 }
