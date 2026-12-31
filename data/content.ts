@@ -6,6 +6,14 @@ export const content = {
       title: "Elias Moraes | Engenheiro de Software",
       description: "Engenheiro de software com experiência em desenvolvimento backend, PHP, Laravel, APIs REST, infraestrutura em nuvem, automação e inteligência artificial aplicada."
     },
+    header: {
+      navigationLabel: "Navegação principal",
+      languageLabel: "Selecionar idioma",
+      about: "Sobre",
+      experience: "Experiência",
+      projects: "Projetos",
+      contact: "Contato",
+    },
     hero: {
       role: "Engenheiro de Software | Desenvolvedor Backend",
       headline: "Desenvolvimento software confiável para resolver problemas reais.",
@@ -266,6 +274,14 @@ export const content = {
     seo: {
       title: "Elias Moraes | Software Engineer",
       description: "Software engineer experienced in backend development, PHP, Laravel, REST APIs, cloud infrastructure, automation, and applied artificial intelligence."
+    },
+    header: {
+      navigationLabel: "Main navigation",
+      languageLabel: "Select language",
+      about: "About",
+      experience: "Experience",
+      projects: "Projects",
+      contact: "Contact",
     },
     hero: {
       role: "Software Engineer | Backend Developer",
