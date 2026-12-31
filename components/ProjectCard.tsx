@@ -1,66 +1,134 @@
 
-import type { Project, ProjectLinkLabels } from "@/types/portfolio";
+import type {
+  Project,
+  ProjectLinkLabels,
+  ProjectCaseStudyLabels,
+} from "@/types/portfolio";
 
 interface ProjectCardProps {
   project: Project;
   labels: ProjectLinkLabels;
+  caseStudyLabels: ProjectCaseStudyLabels;
 }
 
-export default function ProjectCard({project,labels,}: ProjectCardProps) {
-  return (
-    <article className="rounded-2xl border border-slate-800 bg-slate-950 p-6 transition-colors hover:border-slate-700">
+export default function ProjectCard({
+  project,
+  labels,
+  caseStudyLabels,
+}: ProjectCardProps) {
+  const caseStudy = project.caseStudy;
+  const Title = caseStudy ? "h3" : "h4";
 
-      <p className="text-sm font-medium text-teal-400">
+  return (
+    <article
+      aria-labelledby={`project-${project.id}-title`}
+      className={`flex h-full flex-col rounded-xl border bg-surface ${
+        caseStudy
+          ? "border-accent/30 p-6 sm:p-8"
+          : "border-edge p-5"
+      }`}
+    >
+      <p className="text-sm font-medium text-accent">
         {project.category}
       </p>
 
-      <h3 className="mt-2 text-2xl font-bold">
+      <Title
+        id={`project-${project.id}-title`}
+        className={`mt-2 font-semibold text-ink ${
+          caseStudy ? "text-2xl" : "text-xl"
+        }`}
+      >
         {project.title}
-      </h3>
+      </Title>
 
-      <p className="mt-4 leading-relaxed text-slate-400">
+      <p className="mt-3 leading-relaxed text-muted">
         {project.description}
       </p>
 
-      <div className="mt-5 flex flex-wrap gap-2">
-        {project.tech.map((tech) => (
-          <span
-            key={tech}
-            className="rounded-full bg-slate-800 px-3 py-1 text-sm text-slate-300"
-          >
-            {tech}
-          </span>
-        ))}
-      </div>
+      {caseStudy && (
+        <div className="mt-6 space-y-6">
+          <div>
+            <h4 className="mb-2 font-semibold text-ink">
+              {caseStudyLabels.problem}
+            </h4>
 
-      {(project.linkLive || project.linkGithub) && (
-        <div className="mt-6 flex flex-wrap gap-4">
+            <p className="leading-relaxed text-muted">
+              {caseStudy.problem}
+            </p>
+          </div>
 
-          {project.linkLive && (
-            <a
-              href={project.linkLive}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-teal-400 transition-colors hover:text-teal-300"
-            >
-              {project.liveLabel ?? labels.liveDemo } ↗
-            </a>
-          )}
+          <div>
+            <h4 className="mb-3 font-semibold text-ink">
+              {caseStudyLabels.architecture}
+            </h4>
 
-          {project.linkGithub && (
-            <a
-              href={project.linkGithub}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-slate-300 transition-colors hover:text-white"
-            >
-              {labels.sourceCode} ↗
-            </a>
-          )}
+            <ol className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              {caseStudy.flow.map((step, index) => (
+                <li
+                  key={step}
+                  className="flex items-start gap-3 rounded-lg border border-edge bg-canvas p-3 text-sm text-muted"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="font-mono text-accent"
+                  >
+                    {index + 1}
+                  </span>
 
+                  {step}
+                </li>
+              ))}
+            </ol>
+          </div>
+
+          <div>
+            <h4 className="mb-2 font-semibold text-ink">
+              {caseStudyLabels.decisions}
+            </h4>
+
+            <ul className="list-disc space-y-2 pl-5 text-muted">
+              {caseStudy.decisions.map((decision) => (
+                <li key={decision}>{decision}</li>
+              ))}
+            </ul>
+          </div>
         </div>
       )}
 
+      <ul className="mt-6 flex flex-wrap gap-2">
+        {project.tech.map((technology) => (
+          <li
+            key={technology}
+            className="rounded-md border border-edge px-3 py-1 text-xs text-muted"
+          >
+            {technology}
+          </li>
+        ))}
+      </ul>
+
+      <div className="mt-auto flex flex-wrap gap-4 pt-6 text-sm font-medium">
+        {project.linkGithub && (
+          <a
+            href={project.linkGithub}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            {labels.sourceCode}
+          </a>
+        )}
+
+        {project.linkLive && (
+          <a
+            href={project.linkLive}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            {project.liveLabel ?? labels.liveDemo}
+          </a>
+        )}
+      </div>
     </article>
   );
 }

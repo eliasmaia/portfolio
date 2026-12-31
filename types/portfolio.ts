@@ -27,11 +27,14 @@ export interface Project {
     linkLive: string | null;
     linkGithub: string | null;
     liveLabel?: string;
+    caseStudy?: ProjectCaseStudy;
 }
 
 export interface ProjectsContent {
     title: string;
+    otherProjectsTitle: string;
     labels: ProjectLinkLabels;
+    caseStudyLabels: ProjectCaseStudyLabels;
     items: Project[];
 }
 
@@ -50,16 +53,6 @@ export interface HighlightsContent {
     items: HighlightItem[];
     languagesTitle: string;
     languages: LanguageProficiency[];
-}
-
-export interface ServiceItem {
-    title: string;
-    description: string;
-}
-
-export interface ServicesContent {
-  title: string;
-  items: ServiceItem[];
 }
 
 export interface FooterContent {
@@ -82,7 +75,6 @@ export interface PortfolioContent {
     projects: ProjectsContent;
     highlights: HighlightsContent;
     education: EducationContent;
-    services: ServicesContent;
     footer: FooterContent;
 }
 
@@ -136,4 +128,16 @@ export interface HeaderContent {
   experience: string;
   projects: string;
   contact: string;
+}
+
+export interface ProjectCaseStudy {
+  problem: string;
+  flow: string[];
+  decisions: string[];
+}
+
+export interface ProjectCaseStudyLabels {
+  problem: string;
+  architecture: string;
+  decisions: string;
 }
