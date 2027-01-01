@@ -66,6 +66,7 @@ export interface FooterContent {
 }
 
 export interface PortfolioContent {
+    resume: ResumeContent;
     seo: SeoContent;
     header: HeaderContent;
     hero: HeroContent;
@@ -140,4 +141,9 @@ export interface ProjectCaseStudyLabels {
   problem: string;
   architecture: string;
   decisions: string;
+}
+
+export interface ResumeContent {
+  label: string;
+  href: string;
 }

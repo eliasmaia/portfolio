@@ -111,6 +111,7 @@ export default function ProjectCard({
           <a
             href={project.linkGithub}
             target="_blank"
+            aria-label={`${labels.sourceCode} — ${project.title}`}
             rel="noopener noreferrer"
             className="text-accent hover:underline"
           >
@@ -122,6 +123,7 @@ export default function ProjectCard({
           <a
             href={project.linkLive}
             target="_blank"
+            aria-label={`${project.liveLabel ?? labels.liveDemo} — ${project.title}`}
             rel="noopener noreferrer"
             className="text-accent hover:underline"
           >

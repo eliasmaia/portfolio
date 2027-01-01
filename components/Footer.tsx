@@ -1,63 +1,67 @@
-
-import type { FooterContent } from "@/types/portfolio";
+import type {
+  FooterContent,
+  ResumeContent,
+} from "@/types/portfolio";
 
 interface FooterProps {
   content: FooterContent;
+  resume: ResumeContent;
 }
 
 export default function Footer({
   content,
+  resume,
 }: FooterProps) {
   return (
-    <footer
-      id="contact"
-      className="border-t border-slate-800 bg-slate-950 py-8 text-slate-400"
-    >
-      <div className="container mx-auto px-4">
-        <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
+    <footer id="contact" className="border-t border-edge">
+      <div className="portfolio-container section-spacing">
+        <h2 className="section-heading">
+          {content.contactLabel}
+        </h2>
 
-          <p className="text-sm text-slate-500">
-            © {new Date().getFullYear()} {content.rights}
+        <p className="max-w-2xl leading-relaxed text-muted">
+          {content.contactText}
+        </p>
+
+        <div className="mt-6 flex flex-wrap gap-5 text-sm font-medium">
+          <a
+            href={`mailto:${content.email}`}
+            className="text-accent hover:underline"
+          >
+            {content.emailLabel}
+          </a>
+
+          <a
+            href={content.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            href={content.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            GitHub
+          </a>
+
+          <a
+            href={resume.href}
+            download
+            className="text-accent hover:underline"
+          >
+            {resume.label}
+          </a>
+        </div>
+
+        <div className="mt-10 border-t border-edge pt-6">
+          <p className="text-sm text-muted">
+            © {new Date().getFullYear()} Elias Moraes. {content.rights}
           </p>
-
-          <div className="flex items-center gap-3 text-sm font-medium">
-
-            <span className="mr-1 text-xs font-semibold uppercase tracking-wider text-slate-500">
-              {content.contactLabel}
-            </span>
-
-            {content.email && (
-              <a
-                href={`mailto:${content.email}`}
-                className="rounded-lg border border-slate-800 bg-slate-900 px-3 py-1.5 text-slate-300 transition-colors hover:border-teal-500/50 hover:bg-slate-800 hover:text-teal-400"
-              >
-                {content.emailLabel}
-              </a>
-            )}
-
-            {content.linkedin && (
-              <a
-                href={content.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg border border-slate-800 bg-slate-900 px-3 py-1.5 text-slate-300 transition-colors hover:border-teal-500/50 hover:bg-slate-800 hover:text-teal-400"
-              >
-                LinkedIn ↗
-              </a>
-            )}
-
-            {content.github && (
-              <a
-                href={content.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg border border-slate-800 bg-slate-900 px-3 py-1.5 text-slate-300 transition-colors hover:border-teal-500/50 hover:bg-slate-800 hover:text-teal-400"
-              >
-                GitHub ↗
-              </a>
-            )}
-
-          </div>
         </div>
       </div>
     </footer>

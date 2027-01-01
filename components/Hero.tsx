@@ -1,10 +1,11 @@
-import type { HeroContent } from "@/types/portfolio";
+import type { ResumeContent, HeroContent } from "@/types/portfolio";
 
 interface HeroProps {
   content: HeroContent;
+  resume: ResumeContent;
 }
 
-export default function Hero({ content }: HeroProps) {
+export default function Hero({ content, resume }: HeroProps) {
   return (
     <section
       id="home"
@@ -40,6 +41,14 @@ export default function Hero({ content }: HeroProps) {
             className="rounded-lg border border-edge px-6 py-3 font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
           >
             {content.ctaContact}
+          </a>
+
+          <a
+            href={resume.href}
+            download
+            className="rounded-lg border border-edge px-6 py-3 font-medium text-muted transition-colors hover:border-accent hover:text-accent"
+          >
+            {resume.label}
           </a>
         </div>
     </section>

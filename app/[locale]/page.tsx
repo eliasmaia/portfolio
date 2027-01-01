@@ -64,7 +64,7 @@ export default async function Home({params} : PageProps) {
       <Header lang={locale} content={localizedContent.header} />
 
       <main id="main-content" className="flex-1">
-        <Hero content={localizedContent.hero} />
+        <Hero content={localizedContent.hero} resume={localizedContent.resume} />
         <About content={localizedContent.about} />
         <Experience content={localizedContent.experience} />
         <Skills content={localizedContent.skills} />
@@ -73,7 +73,7 @@ export default async function Home({params} : PageProps) {
         <Highlights content={localizedContent.highlights} />
       </main>
 
-      <Footer content={localizedContent.footer} />
+      <Footer content={localizedContent.footer} resume={localizedContent.resume} />
     </div>
   );
 }

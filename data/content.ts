@@ -2,6 +2,10 @@ import type { Language, PortfolioContent } from "@/types/portfolio";
 
 export const content = {
   pt: {
+    resume: {
+      label: "Baixar currículo",
+      href: "/resumes/elias-moraes-cv-pt.pdf",
+    },
     seo: {
       title: "Elias Moraes | Engenheiro de Software",
       description: "Engenheiro de software com experiência em desenvolvimento backend, PHP, Laravel, APIs REST, infraestrutura em nuvem, automação e inteligência artificial aplicada."
@@ -178,56 +182,85 @@ export const content = {
         }
       ]
     },
-    services: {
-      title: "Como posso ajudar seu negócio",
-      items: [
-        {
-          title: "Landing Pages & Páginas Comerciais",
-          description: "Páginas leves, responsivas e estruturadas para SEO técnico e carregamento rápido."
-        },
-        {
-          title: "Sistemas Web & Aplicações Sob Medida",
-          description: "Desenvolvimento de plataformas completas, painéis administrativos e aplicações web estruturadas para crescer."
-        },
-        {
-          title: "Automação & Integrações",
-          description: "Conexão entre sistemas via APIs, rotinas automatizadas e otimização de fluxos internos."
-        }
-      ]
-    },
     projects: {
       title: "Projetos em Destaque",
+      otherProjectsTitle: "Outros projetos",
       labels: {
         liveDemo: "Ver projeto",
         sourceCode: "Código-fonte",
+      },
+      caseStudyLabels: {
+        problem: "Problema",
+        architecture: "Fluxo da aplicação",
+        decisions: "Decisões técnicas",
       },
       items: [
         {
           id: "teresina-daily-pulse",
           title: "Teresina Daily Pulse",
           category: "Engenharia de IA / Automação",
-          description: "Pipeline automatizado que transforma notícias locais em episódios diários de podcast, utilizando embeddings para deduplicação semântica, LLMs com validação de saídas estruturadas, síntese de voz e publicação via RSS.",
+          description: "Pipeline automatizado de processamento de notícias que transforma conteúdos de múltiplos portais regionais em um podcast diário, utilizando deduplicação semântica, modelos de linguagem, validação estruturada e síntese de voz, com publicação automatizada via RSS.",
           tech: [
             "Python",
             "FastAPI",
-            "LLMs",
-            "Embeddings",
             "Pydantic",
-            "GitHub Actions"
+            "Gemini",
+            "Groq",
+            "Vector Embeddings",
+            "Edge-TTS",
+            "GitHub Actions",
+            "GitHub Pages",
           ],
           linkLive: "https://open.spotify.com/show/504MGJgBqPR2B2kNo1V8MG",
           linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse",
-          liveLabel: "Ouvir podcast"
+          liveLabel: "Ouvir podcast",
+          caseStudy: {
+            problem: "O acompanhamento de notícias locais exige a consulta a diferentes portais, frequentemente com informações fragmentadas e matérias repetidas sobre um mesmo acontecimento.",
+            flow: [
+              "Coleta e enriquecimento concorrente",
+              "Embeddings e agrupamento semântico",
+              "Geração e validação estruturada",
+              "Síntese de voz e publicação RSS",
+            ],
+            decisions: [
+              "Agrupamento de notícias por similaridade de cosseno, com priorização de acontecimentos cobertos por múltiplas fontes.",
+              "Validação das respostas dos LLMs por meio de contratos Pydantic.",
+              "Fallback entre modelos e provedores, com estratégias de degradação graciosa diante de falhas externas.",
+              "Execução automatizada e publicação de episódios sem necessidade de um servidor dedicado permanentemente ativo.",
+            ],
+          },
         },
         {
           id: "vasco-news-engine",
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
-          description: "Serviço automatizado de agregação de notícias que realiza coleta concorrente em múltiplas fontes, utiliza persistência em nuvem para evitar notificações duplicadas e distribui atualizações via Telegram.",
-          tech: ["Go (Golang)", "Turso (libSQL)", "GitHub Actions", "Telegram API"],
+          description: "Serviço automatizado de monitoramento e agregação de notícias, desenvolvido em Go, com coleta concorrente de múltiplas fontes, persistência de dados em nuvem e distribuição de novas publicações via Telegram.",          
+          tech: [
+            "Go",
+            "Colly",
+            "Turso",
+            "libSQL",
+            "Telegram Bot API",
+            "GitHub Actions",
+          ],
           linkLive: "https://t.me/vascaonews",
           linkGithub: "https://github.com/eliasmaia/vasco-news-engine",
-          liveLabel: "Ver canal no Telegram"
+          liveLabel: "Ver canal no Telegram",
+          caseStudy: {
+            problem: "Centralizar notícias publicadas em diferentes portais esportivos e distribuí-las automaticamente, evitando notificações repetidas.",
+            flow: [
+              "Coleta concorrente de notícias",
+              "Consolidação dos resultados",
+              "Verificação de links no banco",
+              "Notificação e persistência",
+            ],
+            decisions: [
+              "Processamento concorrente utilizando Goroutines, Channels e WaitGroups.",
+              "Arquitetura modular baseada em interfaces para facilitar a inclusão de novas fontes.",
+              "Persistência em Turso/libSQL para identificar notícias já notificadas entre diferentes execuções.",
+              "Separação das responsabilidades de coleta, persistência, formatação e entrega de mensagens.",
+            ],
+          },
         },
         {
           id: "go-shortener",
@@ -262,7 +295,7 @@ export const content = {
     },
     footer: {
       rights: "Elias Moraes. Todos os direitos reservados.",
-      contactText: "Quer desenvolver um projeto ou discutir uma oportunidade?",
+      contactText: "Estou aberto a conversar sobre oportunidades em engenharia de software, colaborações técnicas e novos projetos.",
       contactLabel: "Contato:",
       emailLabel: "E-mail",
       email: "eeliasmaia@gmail.com",
@@ -271,6 +304,10 @@ export const content = {
     }
   },
   en: {
+    resume: {
+      label: "Download résumé",
+      href: "/resumes/elias-moraes-resume-en.pdf",
+    },
     seo: {
       title: "Elias Moraes | Software Engineer",
       description: "Software engineer experienced in backend development, PHP, Laravel, REST APIs, cloud infrastructure, automation, and applied artificial intelligence."
@@ -446,56 +483,85 @@ export const content = {
         }
       ]
     },
-    services: {
-      title: "How I can help your business",
-      items: [
-        {
-          title: "Landing Pages & Commercial Sites",
-          description: "Fast, responsive pages built with clean structure and technical SEO best practices."
-        },
-        {
-          title: "Custom Web Apps & Platforms",
-          description: "End-to-end web systems, dashboards, and backend architectures designed for long-term maintainability."
-        },
-        {
-          title: "Automation & API Integrations",
-          description: "System-to-system integrations, background workers, and workflow automation to eliminate manual bottlenecks."
-        }
-      ]
-    },
     projects: {
       title: "Featured Projects",
+      otherProjectsTitle: "Other projects",
       labels: {
         liveDemo: "View project",
         sourceCode: "Source code",
+      },
+      caseStudyLabels: {
+        problem: "Problem",
+        architecture: "Application workflow",
+        decisions: "Engineering decisions",
       },
       items: [
         {
           id: "teresina-daily-pulse",
           title: "Teresina Daily Pulse",
           category: "AI Engineering / Automation",
-          description: "An automated news-to-podcast pipeline that uses vector embeddings for semantic deduplication, LLMs with structured output validation, text-to-speech, and scheduled publication through RSS.",
+          description: "An automated news processing pipeline that transforms content from multiple regional news outlets into a daily podcast using semantic deduplication, large language models, structured output validation, and text-to-speech, with automated RSS publishing.",
           tech: [
             "Python",
             "FastAPI",
-            "LLMs",
-            "Embeddings",
             "Pydantic",
-            "GitHub Actions"
+            "Gemini",
+            "Groq",
+            "Vector Embeddings",
+            "Edge-TTS",
+            "GitHub Actions",
+            "GitHub Pages",
           ],
           linkLive: "https://open.spotify.com/show/504MGJgBqPR2B2kNo1V8MG",
           linkGithub: "https://github.com/eliasmaia/teresina-daily-pulse",
-          liveLabel: "Listen to podcast"
+          liveLabel: "Listen to podcast",
+          caseStudy: {
+            problem: "Following local news requires browsing multiple outlets, often resulting in fragmented information and repeated coverage of the same events.",
+            flow: [
+              "Concurrent collection and enrichment",
+              "Embeddings and semantic clustering",
+              "Structured generation and validation",
+              "Speech synthesis and RSS publishing",
+            ],
+            decisions: [
+              "Cosine similarity-based news clustering, prioritizing events covered by multiple sources.",
+              "LLM response validation through Pydantic data contracts.",
+              "Model and provider fallback strategies, with graceful degradation when external services fail.",
+              "Automated execution and episode publishing without requiring a continuously running dedicated server.",
+            ],
+          },
         },
         {
           id: "vasco-news-engine",
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
-          description: "An automated news aggregation service that collects articles concurrently from multiple sources, uses cloud persistence to prevent duplicate notifications, and delivers updates via Telegram.",  
-          tech: ["Go (Golang)", "Turso (libSQL)", "GitHub Actions", "Telegram API"],
+          description: "An automated news monitoring and aggregation service built with Go, featuring concurrent data collection from multiple sources, cloud-based persistence, and automated delivery of new articles through Telegram.",
+          tech: [
+            "Go",
+            "Colly",
+            "Turso",
+            "libSQL",
+            "Telegram Bot API",
+            "GitHub Actions",
+          ],
           linkLive: "https://t.me/vascaonews",
           linkGithub: "https://github.com/eliasmaia/vasco-news-engine",
-          liveLabel: "View Telegram channel"
+          liveLabel: "View Telegram channel",
+          caseStudy: {
+           problem: "Centralizing news published across multiple sports outlets and distributing new articles automatically while avoiding duplicate notifications.",
+            flow: [
+              "Concurrent news collection",
+              "Result aggregation",
+              "Database link verification",
+              "Notification and persistence",
+            ],
+            decisions: [
+              "Concurrent processing using goroutines, channels, and wait groups.",
+              "Modular, interface-based architecture to simplify the integration of new sources.",
+              "Turso/libSQL persistence to identify previously delivered articles across executions.",
+              "Separation of responsibilities for data collection, storage, message formatting, and delivery.",
+            ],
+          },
         },
         {
           id: "go-shortener",
@@ -530,7 +596,7 @@ export const content = {
     },
     footer: {
       rights: "Elias Moraes. All rights reserved.",
-      contactText: "Looking to build a project or discuss an engineering opportunity?",
+      contactText: "I'm open to discussing software engineering opportunities, technical collaborations, and new projects.",
       contactLabel: "Contact:",
       emailLabel: "Email",
       email: "eeliasmaia@gmail.com",

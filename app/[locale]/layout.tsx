@@ -8,6 +8,7 @@ import { notFound } from "next/navigation";
 import { content, isLanguage } from "@/data/content";
 
 import "../globals.css";
+import { SITE_URL } from "@/data/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,7 +21,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://eliasmoraes.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   authors: [
     {
       name: "Elias Moraes",
