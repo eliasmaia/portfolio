@@ -15,7 +15,7 @@ Personal portfolio showcasing my professional experience, technical projects, an
 - Professional experience and technical project case studies
 - Type-safe content dictionaries
 - SEO metadata and localized canonical URLs
-- Sitemap, robots.txt, and generated Open Graph image
+- Sitemap, robots.txt, and locale-specific Open Graph images
 - Downloadable public résumés
 
 ## Tech Stack
@@ -24,15 +24,19 @@ Personal portfolio showcasing my professional experience, technical projects, an
 - React
 - TypeScript
 - Tailwind CSS
-- Vercel
+- Vercel — Hosting and Deployment
+- Vercel Blob — Object Storage
 
 ## Project Structure
 
 ```text
 app/
 ├── [locale]/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── opengraph-image.tsx
+├── favicon.ico
 ├── globals.css
-├── opengraph-image.tsx
 ├── robots.ts
 └── sitemap.ts
 
@@ -50,6 +54,9 @@ public/
 - Locale-based routing to support shareable URLs and multilingual SEO.
 - Static generation of localized portfolio pages.
 - Semantic HTML and accessible navigation.
+- External storage of public résumé PDFs using Vercel Blob, keeping
+  them out of the Git repository and allowing independent document
+  management.
 
 ## Getting Started
 
