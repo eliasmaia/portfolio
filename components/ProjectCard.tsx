@@ -106,14 +106,14 @@ export default function ProjectCard({
         ))}
       </ul>
 
-      <div className="mt-auto flex flex-wrap gap-4 pt-6 text-sm font-medium">
+      <div className="mt-auto flex flex-wrap gap-2 pt-6 text-sm font-medium">
         {project.linkGithub && (
           <a
             href={project.linkGithub}
             target="_blank"
             aria-label={`${labels.sourceCode} — ${project.title}`}
             rel="noopener noreferrer"
-            className="text-accent hover:underline"
+            className="inline-flex min-h-11 items-center justify-center rounded-lg bg-accent px-4 py-2 text-canvas transition-colors hover:bg-accent/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             {labels.sourceCode}
           </a>
@@ -125,7 +125,7 @@ export default function ProjectCard({
             target="_blank"
             aria-label={`${project.liveLabel ?? labels.liveDemo} — ${project.title}`}
             rel="noopener noreferrer"
-            className="text-accent hover:underline"
+            className="inline-flex min-h-11 items-center justify-center rounded-lg border border-accent/40 px-4 py-2 text-accent transition-colors hover:bg-accent/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             {project.liveLabel ?? labels.liveDemo}
           </a>

@@ -12,6 +12,7 @@ import Projects from "@/components/Projects";
 import Highlights from "@/components/Highlights";
 import Footer from "@/components/Footer";
 
+
 interface PageProps {
   params: Promise<{ locale: string }>;
 }

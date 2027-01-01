@@ -4,7 +4,7 @@ export const content = {
   pt: {
     resume: {
       label: "Baixar currículo",
-      href: "/resumes/elias-moraes-cv-pt.pdf",
+      href: "https://e3qpwhmjbajvkywu.public.blob.vercel-storage.com/elias-moraes-cv-pt.pdf",
     },
     seo: {
       title: "Elias Moraes | Engenheiro de Software",
@@ -20,7 +20,7 @@ export const content = {
     },
     hero: {
       role: "Engenheiro de Software | Desenvolvedor Backend",
-      headline: "Desenvolvimento software confiável para resolver problemas reais.",
+      headline: "Desenvolvimento de software confiável para resolver problemas reais.",
       subtext: "Engenheiro de software com mais de 7 anos de experiência no desenvolvimento de aplicações web, APIs REST e soluções em nuvem. Experiência com PHP/Laravel e equipes internacionais, com atuação crescente em automação com Python e inteligência artificial aplicada.",
       ctaProjects: "Explorar Projetos",
       ctaContact: "Entre em Contato",
@@ -28,7 +28,7 @@ export const content = {
     about: {
       title: "Sobre mim",
       paragraphs: [
-        "Sou engenheiro de software brasileiro, formado em Ciência da Computação, com mais de sete anos de experiência em desenvolvimento de software. Trabalhei em equipes distribuídas e multiculturais, contribuindo para soluções nas áreas de educação, desenvolvimento social e operações empresariais.",
+        "Sou um engenheiro de software brasileiro, formado em Ciência da Computação, com mais de sete anos de experiência em desenvolvimento de software. Trabalhei em equipes distribuídas e multiculturais, contribuindo para soluções nas áreas de educação, desenvolvimento social e operações empresariais.",
         "Minha trajetória profissional está concentrada no desenvolvimento backend com PHP e Laravel. Também desenvolvo projetos independentes explorando automação, sistemas concorrentes, processamento de dados e inteligência artificial aplicada."
       ]
     },
@@ -114,7 +114,6 @@ export const content = {
           },
         ]
         },
-        
     skills: {
       title: "Tecnologias & Ferramentas",
       categories: [
@@ -234,7 +233,7 @@ export const content = {
           id: "vasco-news-engine",
           title: "Vasco News Engine",
           category: "Backend / Go & Cloud",
-          description: "Serviço automatizado de monitoramento e agregação de notícias, desenvolvido em Go, com coleta concorrente de múltiplas fontes, persistência de dados em nuvem e distribuição de novas publicações via Telegram.",          
+          description: "Serviço automatizado de monitoramento e agregação de notícias, desenvolvido em Go, com coleta concorrente de múltiplas fontes, persistência de dados em nuvem e distribuição de novas publicações via Telegram.",
           tech: [
             "Go",
             "Colly",
@@ -306,7 +305,7 @@ export const content = {
   en: {
     resume: {
       label: "Download résumé",
-      href: "/resumes/elias-moraes-resume-en.pdf",
+      href: "https://e3qpwhmjbajvkywu.public.blob.vercel-storage.com/elias-moraes-resume-en.pdf",
     },
     seo: {
       title: "Elias Moraes | Software Engineer",
