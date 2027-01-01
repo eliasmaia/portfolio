@@ -60,7 +60,7 @@ export default function Footer({
 
         <div className="mt-10 border-t border-edge pt-6">
           <p className="text-sm text-muted">
-            © {new Date().getFullYear()} Elias Moraes. {content.rights}
+            © {new Date().getFullYear()} {content.rights}
           </p>
         </div>
       </div>
