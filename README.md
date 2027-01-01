@@ -1,63 +1,100 @@
-# Elias Maia — Personal Portfolio & Website
 
-[Português](#português) | [English](#english)
+# Elias Moraes — Portfolio
 
----
+Personal portfolio showcasing my professional experience, technical projects, and software engineering skills, with a focus on backend development, APIs, and applied AI.
 
-<a name="português"></a>
-## 🇧🇷 Português
+## Live Portfolio
 
-Este é o repositório do meu portfólio profissional e bilíngue (PT/EN), desenvolvido para apresentar meus projetos, competências técnicas e trajetória em Engenharia de Software.
+- [English](https://eliasmoraes.vercel.app/en)
+- [Português](https://eliasmoraes.vercel.app/pt)
 
-🚀 **Acesse o site no ar:** [eliasmoraes.vercel.app](https://eliasmoraes.vercel.app)
+## Features
 
-### 🛠️ Tecnologias & Arquitetura
-- **Framework:** Next.js 14 (App Router)
-- **Linguagem:** TypeScript
-- **Estilização:** Tailwind CSS
-- **Internacionalização (i18n):** Padrão Dicionário com desacoplamento total do conteúdo via `content.ts`
-- **Hospedagem & CI/CD:** Vercel
+- Bilingual content with locale-based routing
+- Responsive and accessible user interface
+- Professional experience and technical project case studies
+- Type-safe content dictionaries
+- SEO metadata and localized canonical URLs
+- Sitemap, robots.txt, and generated Open Graph image
+- Downloadable public résumés
 
-### 💻 Executando o projeto localmente
+## Tech Stack
+
+- Next.js — App Router
+- React
+- TypeScript
+- Tailwind CSS
+- Vercel
+
+## Project Structure
+
+```text
+app/
+├── [locale]/
+├── globals.css
+├── opengraph-image.tsx
+├── robots.ts
+└── sitemap.ts
+
+components/
+data/
+types/
+public/
+```
+
+## Architectural Decisions
+
+- Separation of content from presentation through localized dictionaries.
+- TypeScript interfaces to establish explicit data contracts.
+- Reusable components with well-defined responsibilities.
+- Locale-based routing to support shareable URLs and multilingual SEO.
+- Static generation of localized portfolio pages.
+- Semantic HTML and accessible navigation.
+
+## Getting Started
+
+Clone the repository:
+
 ```bash
-# Clonar o repositório
 git clone https://github.com/eliasmaia/portfolio.git
-
-# Entrar na pasta do projeto
 cd portfolio
+```
 
-# Instalar dependências
+Install dependencies:
+
+```bash
 npm install
+```
 
-# Rodar o servidor de desenvolvimento
+Start the development server:
+
+```bash
 npm run dev
 ```
 
----
-<a name="english"></a>
-## 🇺🇸 English
+Open http://localhost:3000 in your browser.
 
-This is the repository for my personal bilingual portfolio website (EN/PT), built to showcase my software engineering projects, technical stack, and professional background.
+## Code Quality
 
-🚀 **Live Website:** eliasmoraes.vercel.app
+Run ESLint:
 
-### 🛠️ Tech Stack & Architecture
-- **Framework:** Next.js 14 (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS
-- **Internationalization (i18n):** Dictionary pattern decoupling content from views via content.ts
-- **Deployment & CI/CD:** Vercel
-
-### 💻 Running Locally
 ```bash
-# Clone the repository
-git clone https://github.com/eliasmaia/portfolio.git
+npm run lint
+```
 
-# Navigate into the project folder
-cd portfolio
+Create a production build:
 
-# Install dependencies
-npm install
+```bash
+npm run build
+```
 
-# Start the development server
-npm run dev
+## Deployment
+
+The portfolio is hosted on Vercel, with automatic deployments triggered by updates to the production branch.
+
+## Author
+
+**Elias Moraes**
+
+- [GitHub](https://github.com/eliasmaia)
+- [LinkedIn](https://www.linkedin.com/in/elias-de-moraes-neto)
